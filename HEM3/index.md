@@ -24,7 +24,7 @@
 
 HEM3 brought together a vibrant community for inspiring talks and lively discussions. Thank you to all participants and speakers for making the workshop a great success!
 
-![HEM3 participants gathered for a group photo](group_photo.jpg)
+![HEM3 participants](group_photo.jpg)
 
 ## Background &amp; Motivation {#background}
 
