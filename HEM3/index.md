@@ -20,6 +20,12 @@
   <a href="#contact">Contact</a>
 </nav>
 
+## HEM3 Successfully Concluded!
+
+HEM3 brought together a vibrant community for inspiring talks and lively discussions. Thank you to all participants and speakers for making the workshop a great success!
+
+![HEM3 participants gathered for a group photo](group_photo.jpg)
+
 ## Background &amp; Motivation {#background}
 
 FTQC theorists are working across different physical-system projects in Moonshot (National project for FTQC in Japan), and there is an opportunity to further promote theoretical research and collaboration across different physical systems, within the Moonshot program and more broadly across Japan.  Following the success of the [decoder camp](https://github.com/ysuzuki-qc/qec_camp_1d_rep_code) held at Kyushu University in February 2026, we will host a hackathon and exchange meeting in Osaka to further facilitate such interactions and bring together FTQC theorist / experimentalist from across the Moonshot program and beyond.
